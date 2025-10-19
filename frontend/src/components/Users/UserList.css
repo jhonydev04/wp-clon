@@ -1,0 +1,57 @@
+/* Estilos para la tabla de usuarios */
+.table-responsive {
+  overflow-x: auto;
+}
+
+.table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+/* Estilos para la paginación */
+.pagination-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.pagination-info {
+  font-size: 0.9rem;
+}
+
+.pagination-controls {
+  display: flex;
+}
+
+/* Estilos para la columna de roles */
+.role-column {
+  display: flex;
+  justify-content: flex-start;
+}
+
+/* Estilos para el buscador */
+.search-input {
+  min-width: 250px;
+}
+
+/* Estilos para dispositivos móviles */
+@media (max-width: 768px) {
+  .pagination-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .pagination-info {
+    margin-bottom: 0.5rem;
+  }
+  
+  .search-input {
+    width: 100%;
+  }
+}

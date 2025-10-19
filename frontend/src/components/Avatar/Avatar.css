@@ -1,0 +1,138 @@
+.avatar-container {
+  position: relative;
+  border-radius: 50%;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border-color: #FF7A00;
+  border-width: 2px;
+  border-style: solid;
+  transition: border-color 0.3s ease;
+}
+
+/* Tamaños predefinidos */
+.avatar-xs {
+  width: 38px;
+  height: 38px;
+}
+
+.avatar-sm {
+  width: 40px;
+  height: 40px;
+}
+
+.avatar-md {
+  width: 80px;
+  height: 80px;
+}
+
+.avatar-lg {
+  width: 120px;
+  height: 120px;
+}
+
+.avatar-xl {
+  width: 160px;
+  height: 160px;
+}
+
+.avatar-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.avatar-initials {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.avatar-sm .avatar-initials {
+  font-size: 1rem;
+}
+
+.avatar-lg .avatar-initials {
+  font-size: 2rem;
+}
+
+.avatar-xl .avatar-initials {
+  font-size: 2.5rem;
+}
+
+.avatar-actions {
+  transition: opacity 0.3s ease;
+  justify-content: center;
+  align-items: center;
+  position: absolute; /* Keep absolute positioning for placement */
+  transform: translate(-50%, -50%); /* Center the icon */
+  background-color: transparent; /* Ensure transparent background */
+  display: flex;
+  opacity: 1; /* Make it always visible or control visibility via parent */
+  right: 10px;
+}
+
+.avatar-container:hover .avatar-actions {
+  opacity: 1;
+}
+
+.avatar-action-btn {
+  /* Ajustar márgenes si es necesario después de centrar */
+  margin: 0;
+  padding: 8px; /* Ajustar padding para el tamaño del botón */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #FF7A00; /* Fondo semi-transparente para el botón */
+  color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Añadir sombra para visibilidad */
+}
+
+.avatar-action-btn:hover {
+  background-color: rgba(255, 255, 255, 0.8) !important;
+  color: #333 !important;
+}
+
+/* Ajustes para tamaños específicos - pueden necesitar revisión */
+/* Eliminamos los ajustes de padding específicos ya que el padding se maneja en .avatar-action-btn */
+.avatar-sm .avatar-actions {
+  /* No se necesitan ajustes específicos aquí si el botón se escala */
+}
+
+.avatar-sm .avatar-action-btn {
+  padding: 4px; /* Padding más pequeño para tamaño pequeño */
+  font-size: 0.9rem; /* Ajustar tamaño del icono */
+}
+
+.avatar-lg .avatar-actions,
+.avatar-xl .avatar-actions {
+   /* No se necesitan ajustes específicos aquí */
+}
+
+.avatar-lg .avatar-action-btn {
+   padding: 12px; /* Padding más grande */
+   font-size: 1.5rem; /* Ajustar tamaño del icono */
+}
+
+.avatar-xl .avatar-action-btn {
+   padding: 16px; /* Padding aún más grande */
+   font-size: 2rem; /* Ajustar tamaño del icono */
+}
+
+.avatar-error {
+  position: absolute;
+  bottom: -20px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #dc3545;
+  font-size: 0.8rem;
+}

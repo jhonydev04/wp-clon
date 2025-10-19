@@ -1,0 +1,163 @@
+/* Estilos base para todos los badges de rol */
+.role-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  border-radius: 20px;
+  padding: 0.35rem 0.75rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.role-badge:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Tamaños de badge */
+.role-badge-sm {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+}
+
+.role-badge-md {
+  font-size: 0.875rem;
+  padding: 0.35rem 0.75rem;
+}
+
+.role-badge-lg {
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+}
+
+/* Estilos para el icono */
+.role-icon {
+  margin-right: 0.5rem;
+}
+
+/* Estilos específicos para cada tipo de rol */
+/* Estos colores se aplicarán automáticamente basados en la variante del badge */
+
+/* Superadmin - Rojo */
+.bg-danger.role-badge {
+  background: linear-gradient(135deg, #dc3545 0%, #c82333 100%) !important;
+}
+
+/* Admin - Azul */
+.bg-primary.role-badge {
+  background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%) !important;
+}
+
+/* Editor - Verde */
+.bg-success.role-badge {
+  background: linear-gradient(135deg, #198754 0%, #157347 100%) !important;
+}
+
+/* Autor - Naranja */
+.bg-warning.role-badge {
+  background: linear-gradient(135deg, #FF7A00 0%, #e56e00 100%) !important;
+  color: white !important;
+}
+
+/* Colaborador - Cian */
+.bg-info.role-badge {
+  background: linear-gradient(135deg, #0dcaf0 0%, #0aa2c0 100%) !important;
+  color: white !important;
+}
+
+/* Suscriptor - Gris */
+.bg-secondary.role-badge {
+  background: linear-gradient(135deg, #6c757d 0%, #5a6268 100%) !important;
+}
+
+/* Animación al cargar */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.role-badge {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  /* Puedes agregar más estilos si lo deseas */
+}
+.role-badge:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Tamaños de badge */
+.role-badge-sm {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+}
+
+.role-badge-md {
+  font-size: 0.875rem;
+  padding: 0.35rem 0.75rem;
+}
+
+.role-badge-lg {
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+}
+
+/* Estilos para el icono */
+.role-icon {
+  margin-right: 0.5rem;
+}
+
+/* Estilos específicos para cada tipo de rol */
+/* Estos colores se aplicarán automáticamente basados en la variante del badge */
+
+/* Superadmin - Negro */
+.bg-dark-role-badge {
+  background: linear-gradient(135deg, #000000 0%, #000000 100%) !important;
+}
+
+/* Admin - Rojo */
+.bg-danger.role-badge {
+  background: linear-gradient(135deg, #dc3545 0%, #c82333 100%) !important;
+}
+
+/* Autor - Azul */
+.bg-primary.role-badge {
+  background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%) !important;
+}
+
+/* Editor - Naranja */
+.bg-warning.role-badge {
+  background: linear-gradient(135deg, #FF7A00 0%, #e56e00 100%) !important;
+  color: white !important;
+}
+
+/* Subscriptor - Verde */
+.bg-success.role-badge {
+  background: linear-gradient(135deg, #198754 0%, #157347 100%) !important;
+}
+
+/* Colaborador - Cian */
+.bg-info.role-badge {
+  background: linear-gradient(135deg, #0dcaf0 0%, #0aa2c0 100%) !important;
+  color: white !important;
+}
+
+/* Otros - Gris */
+.bg-secondary.role-badge {
+  background: linear-gradient(135deg, #6c757d 0%, #5a6268 100%) !important;
+}
+
+
+/* Animación al cargar */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.role-badge {
+  animation: fadeIn 0.3s ease-out;
+}

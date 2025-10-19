@@ -1,0 +1,34 @@
+<<<<<<< HEAD
+# Dependencias
+=======
+echo "# Dependencias
+>>>>>>> d51b43efff33667b6b9d0014f95d7b69da22a8a5
+/frontend/node_modules
+/backend/node_modules
+
+# Archivos de entorno
+/frontend/.env
+/backend/.env
+
+# Archivos de construcción
+/frontend/build
+/frontend/.cache
+
+# Archivos de log
+*.log
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración IDE
+.idea
+.vscode
+
+# Archivos de avatar subidos por usuarios
+/backend/public/avatars/*
+<<<<<<< HEAD
+!/backend/public/avatars/avatar_default.png
+=======
+!/backend/public/avatars/avatar_default.png" > .gitignore
+>>>>>>> d51b43efff33667b6b9d0014f95d7b69da22a8a5

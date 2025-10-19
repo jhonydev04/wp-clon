@@ -1,0 +1,33 @@
+.role-modal .modal-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.role-modal .modal-title {
+  color: #495057;
+  font-weight: 600;
+}
+
+.role-modal .form-label {
+  font-weight: 500;
+}
+
+.role-modal .btn-primary {
+  background-color: #FF7A00;
+  border-color: #FF7A00;
+}
+
+.role-modal .btn-primary:hover {
+  background-color: #e56e00;
+  border-color: #e56e00;
+}
+
+.role-modal .btn-secondary {
+  background-color: #6c757d;
+  border-color: #6c757d;
+}
+
+.role-modal .btn-secondary:hover {
+  background-color: #5a6268;
+  border-color: #545b62;
+}

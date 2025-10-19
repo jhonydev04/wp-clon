@@ -1,0 +1,74 @@
+.post-management .card {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: none;
+}
+
+.post-management .card-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e3e6f0;
+}
+
+.post-management .nav-tabs {
+  border-bottom: none;
+}
+
+.post-management .nav-tabs .nav-link {
+  border: none;
+  color: #5a5c69;
+  font-weight: 500;
+}
+
+.post-management .nav-tabs .nav-link.active {
+  color: #4e73df;
+  border-bottom: 2px solid #4e73df;
+  background-color: transparent;
+}
+
+.post-management .card-body {
+  padding: 1.5rem;
+}
+
+.post-management .table th {
+  font-weight: 600;
+  color: #5a5c69;
+}
+
+.post-management .btn-primary {
+  background-color: #4e73df;
+  border-color: #4e73df;
+}
+
+.post-management .btn-primary:hover {
+  background-color: #2e59d9;
+  border-color: #2e59d9;
+}
+
+.post-management .btn-danger {
+  background-color: #e74a3b;
+  border-color: #e74a3b;
+}
+
+.post-management .btn-danger:hover {
+  background-color: #be2617;
+  border-color: #be2617;
+}
+
+
+/* Estilos para la gestión de publicaciones */
+.post-management-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.post-management-title {
+  color: #0A1622;
+  font-weight: 600;
+}
+
+.post-action-btn {
+  transition: all 0.3s ease;
+}
+
+.post-action-btn:hover {
+  transform: scale(1.05);
+}

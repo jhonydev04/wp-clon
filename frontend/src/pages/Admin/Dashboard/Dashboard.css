@@ -1,0 +1,89 @@
+.admin-dashboard {
+  padding: 1.5rem;
+}
+
+.dashboard-row {
+  min-height: calc(100vh - 200px);
+  margin: 0;
+}
+
+.sidebar-col {
+  padding: 0;
+  transition: all 0.3s ease;
+  width: 220px;
+  flex: 0 0 220px;
+}
+
+.sidebar-col.collapsed {
+  width: 64px;
+  flex: 0 0 64px;
+}
+
+.content-col {
+  padding: 20px;
+  transition: all 0.3s ease;
+  flex: 1;
+}
+
+/* Eliminar esta regla si existe, ya que puede causar problemas */
+/* .content-col.content-expanded {
+  margin-left: -156px;
+} */
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.pagination-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.page-info {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.pagination-controls {
+  display: flex;
+  gap: 5px;
+}
+
+.search-container {
+  margin-bottom: 20px;
+}
+
+.dashboard-nav-dark {
+  background-color: #23272b;
+  min-height: 100%;
+  border-radius: 0.5rem 0 0 0.5rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+.dashboard-nav-dark .nav-link {
+  color: #fff;
+}
+.dashboard-nav-dark .nav-link.active, 
+.dashboard-nav-dark .nav-link:focus, 
+.dashboard-nav-dark .nav-link:hover {
+  background-color: #343a40;
+  color: #fff;
+}
+
+.dashboard-nav-dark .nav-link.active {
+  background-color: #FF7A00;
+  color: white;
+}
+
+.dashboard-nav-dark .nav-link:hover:not(.active) {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Cabecera principal del Dashboard */
+.admin-card > .card-header {
+  background-color: #23272b; /* Igual que el sidebar */
+  color: #fff;
+  border-bottom: 1px solid #23272b;
+}

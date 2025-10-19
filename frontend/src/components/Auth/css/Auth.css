@@ -1,0 +1,239 @@
+:root {
+  --primary-orange: #FF7A00;
+  --primary-blue: #0073AA;
+  --dark-blue: #0A1622;
+  --white: #FFFFFF;
+  --light-gray: #F5F7FA;
+  --gray: #6c757d;
+}
+
+.auth-form-container {
+  padding: 20px;
+  background-color: var(--white);
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.auth-title {
+  color: var(--dark-blue);
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.auth-button {
+  background-color: var(--primary-orange);
+  border-color: var(--primary-orange);
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(255, 122, 0, 0.3);
+}
+
+.auth-button:hover {
+  background-color: #e66e00;
+  border-color: #e66e00;
+  transform: translateY(-2px);
+}
+
+.auth-footer {
+  margin-top: 20px;
+  text-align: center;
+  padding-top: 15px;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.register-link, .login-link {
+  color: var(--primary-orange);
+  font-weight: 600;
+}
+
+.register-link:hover, .login-link:hover {
+  color: #e66e00;
+  text-decoration: underline;
+}
+
+.forgot-password-link {
+  color: var(--primary-blue);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.forgot-password-link:hover {
+  color: var(--primary-orange);
+  text-decoration: underline;
+}
+
+/* Estilos para el bocadillo flotante */
+.auth-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 10px;
+  z-index: 1000;
+  min-width: 350px;
+  animation: fadeInDown 0.3s ease;
+}
+
+.auth-dropdown:before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  right: 20px;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 10px solid var(--white);
+  z-index: 1001;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Estilos responsive */
+@media (max-width: 576px) {
+  .auth-dropdown {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+    overflow-y: auto;
+    animation: fadeIn 0.3s ease;
+  }
+  
+  .auth-dropdown:before {
+    display: none;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  .auth-form-container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 0;
+  }
+  
+  .auth-form-container form {
+    flex: 1;
+    overflow-y: auto;
+  }
+}
+
+/* Añadir al archivo Auth.css existente */
+
+.input-icon-wrapper {
+  background-color: var(--primary-orange);
+  border-color: var(--primary-orange);
+  color: var(--white);
+}
+
+.input-icon {
+  width: 16px;
+}
+
+.input-with-icon {
+  border-left: none;
+}
+
+.input-with-icon:focus {
+  box-shadow: none;
+  border-color: var(--primary-orange);
+}
+
+.password-toggle {
+  border-color: #ced4da;
+  border-left: none;
+  background-color: white;
+  color: var(--gray);
+}
+
+.password-toggle:hover {
+  background-color: #f8f9fa;
+  color: var(--primary-orange);
+  border-color: #ced4da;
+}
+
+.password-toggle:focus {
+  box-shadow: none;
+  border-color: var(--primary-orange);
+}
+
+
+/* Estilos para cuando se muestra como página completa */
+.auth-page {
+  max-width: 100%;
+  margin: 0 auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+@media (min-width: 768px) {
+  .auth-page {
+    padding: 40px;
+  }
+}
+
+/* Ajustes para el modo página en móviles */
+@media (max-width: 576px) {
+  .auth-page {
+    border-radius: 0;
+    box-shadow: none;
+    padding: 20px;
+  }
+}
+
+/* Estilos para la página de recuperación de contraseña */
+.success-icon-container {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: var(--light-gray);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.success-icon {
+  font-size: 2rem;
+  color: var(--primary-orange);
+}
+
+/* Animación para el icono de éxito */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.success-icon {
+  animation: pulse 2s infinite;
+}

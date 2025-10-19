@@ -1,0 +1,102 @@
+.role-selector-container {
+  position: relative;
+  width: 100%;
+}
+
+.role-radio-container {
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem;
+  max-height: 150px;
+  overflow-y: auto;
+  width: 100%; /* Asegura que ocupe todo el ancho */
+}
+
+.role-radio-option {
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center; /* Asegura alineación vertical */
+  width: 100%; /* Asegura que ocupe todo el ancho */
+}
+
+.role-radio-option:last-child {
+  margin-bottom: 0;
+}
+
+.role-badge {
+  display: flex;
+  align-items: center;
+  width: 100%; /* Ya está al 100% */
+  font-weight: normal;
+  padding: 0.25rem 0.5rem;
+  margin-left: 0.5rem;
+  /* Asegura que el contenido del badge esté centrado verticalmente */
+  justify-content: flex-start; /* Alinea el contenido a la izquierda */
+  min-height: 24px; /* Altura mínima para asegurar consistencia */
+}
+
+/* Estilo para el radio button cuando está seleccionado */
+.role-radio-option input[type="radio"]:checked + .role-badge {
+  font-weight: bold;
+}
+
+.role-selector-header {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 0.375rem 0.75rem;
+  height: 38px;
+  width: 100%; /* Asegura que ocupe todo el ancho */
+}
+
+.role-selector-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background-color: #fff;
+  border: 1px solid #ced4da;
+  border-radius: 0.25rem;
+  max-height: 200px;
+  overflow-y: auto;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  width: 100%; /* Asegura que ocupe todo el ancho */
+}
+
+.role-option {
+  padding: 0.375rem 0.75rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  width: 100%; /* Asegura que ocupe todo el ancho */
+  display: block; /* Cambia a block para ocupar todo el ancho */
+}
+
+.role-option:hover {
+  background-color: #f8f9fa;
+}
+
+/* Asegurar que el icono y el texto del rol estén alineados */
+.role-icon {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 0.5rem;
+}
+
+.role-text {
+  display: inline-flex;
+  align-items: center;
+  flex-grow: 1; /* Permite que el texto ocupe el espacio disponible */
+}
+
+.placeholder-text {
+  color: #6c757d;
+  width: 100%; /* Asegura que ocupe todo el ancho */
+}
+
+/* Ajuste específico para el radio button */
+.role-radio-option input[type="radio"] {
+  margin-top: 0; /* Elimina el margen superior que podría desalinear */
+  align-self: center; /* Asegura que el radio esté centrado */
+  flex-shrink: 0; /* Evita que el radio se encoja */
+}

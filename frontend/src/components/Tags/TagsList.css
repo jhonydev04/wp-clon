@@ -1,0 +1,268 @@
+.tags-container {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.tags-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.tags-container .btn-primary {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-bottom: 20px;
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tags-container .btn-primary:hover {
+  background-color: #0056b3;
+}
+
+.tags-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.tag-card {
+  background-color: #ffffff; /* Fondo blanco para las tarjetas */
+  border: 1px solid #e0e0e0; /* Borde más suave */
+  border-radius: 10px; /* Bordes más redondeados */
+  /* padding: 20px; Aumentar el padding */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Sombra más pronunciada */
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out; /* Transición para hover */
+  display: flex;
+  flex-direction: column; /* Organizar contenido en columna */
+  justify-content: space-between;
+  height: 100%; /* Asegurar que las tarjetas tengan la misma altura */
+}
+
+.tag-card:hover {
+  transform: translateY(-5px); /* Efecto de elevación al pasar el ratón */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Sombra más intensa al pasar el ratón */
+}
+
+.tag-card .card-title {
+  font-size: 1.4rem; /* Tamaño de fuente más grande para el título */
+  font-weight: 600; /* Negrita para el título */
+  color: #333; /* Color de texto más oscuro */
+  /* margin-bottom: 10px; Espacio debajo del título */
+}
+
+.tag-card .card-text {
+  font-size: 0.95rem; /* Tamaño de fuente ligeramente más grande para el texto */
+  color: #666; /* Color de texto más suave */
+  margin-bottom: 5px; /* Espacio entre líneas de texto */
+}
+
+.tag-card .tag-actions {
+  /* margin-top: 15px; Espacio superior para los botones de acción */
+  display: flex;
+  justify-content: flex-end; /* Alinear botones a la derecha */
+  /* gap: 10px; Espacio entre botones */
+}
+
+/* Estilos para los botones de outline (manteniendo los colores actuales) */
+.tag-actions .btn-edit-outline {
+  background-color: transparent;
+  color: #007bff; /* Color azul del icono */
+  border: 1px solid #007bff;
+  padding: 6px 10px; /* Reducir un poco el padding */
+  border-radius: 5px; /* Bordes ligeramente más redondeados */
+  cursor: pointer;
+  font-size: 0.85rem; /* Tamaño de fuente más pequeño */
+  transition: all 0.2s ease-in-out;
+}
+
+.tag-actions .btn-edit-outline:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+.tag-actions .btn-delete-outline {
+  background-color: transparent;
+  color: #dc3545; /* Color rojo del icono */
+  border: 1px solid #dc3545;
+  padding: 6px 10px; /* Reducir un poco el padding */
+  border-radius: 5px; /* Bordes ligeramente más redondeados */
+  cursor: pointer;
+  font-size: 0.85rem; /* Tamaño de fuente más pequeño */
+  transition: all 0.2s ease-in-out;
+}
+
+.tag-actions .btn-delete-outline:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Ajustes para el encabezado de la tarjeta principal */
+.tags-management-card .card-header {
+  background-color: #f8f9fa; /* Fondo más claro para el encabezado */
+  border-bottom: 1px solid #e9ecef; /* Borde inferior suave */
+  padding: 20px 25px; /* Más padding */
+}
+
+.tags-management-card .card-header h2 {
+  font-size: 1.8rem; /* Tamaño de fuente más grande para el título principal */
+  color: #343a40; /* Color de texto más oscuro */
+}
+
+/* Ajustes para el buscador */
+.input-group .form-control {
+  border-radius: 0.25rem; /* Bordes redondeados */
+}
+
+.input-group .input-group-text {
+  background-color: #e9ecef; /* Fondo para el icono de búsqueda */
+  border-right: none; /* Eliminar borde derecho */
+  border-radius: 0.25rem 0 0 0.25rem; /* Bordes redondeados solo a la izquierda */
+}
+
+.input-group .form-control {
+  border-left: none; /* Eliminar borde izquierdo */
+  border-radius: 0 0.25rem 0.25rem 0; /* Bordes redondeados solo a la derecha */
+}
+
+/* Ajustes para el modal de formulario */
+.tag-form-content {
+  padding: 40px; /* Aumentar el padding del modal */
+  border-radius: 12px; /* Bordes más redondeados */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25); /* Sombra más profunda */
+}
+
+.tag-form-content h3 {
+  font-size: 1.6rem; /* Tamaño de fuente más grande para el título del modal */
+  margin-bottom: 25px;
+}
+
+.tag-form-content .form-control {
+  padding: 12px; /* Más padding para los inputs del formulario */
+  border-radius: 6px; /* Bordes redondeados */
+}
+
+.tag-form-content .form-actions button {
+  padding: 10px 20px; /* Más padding para los botones del formulario */
+  border-radius: 6px; /* Bordes redondeados */
+  font-size: 1rem;
+}
+
+.tag-actions .btn-edit-outline {
+  background-color: transparent;
+  color: #007bff; /* Color azul del icono */
+  border: 1px solid #007bff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+.tag-actions .btn-edit-outline:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+.tag-actions .btn-delete-outline {
+  background-color: transparent;
+  color: #dc3545; /* Color rojo del icono */
+  border: 1px solid #dc3545;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+.tag-actions .btn-delete-outline:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
+.error-message {
+  color: red;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.tag-form-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.tag-form-content {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 400px;
+}
+
+.tag-form-content h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.tag-form-content input[type="text"] {
+  width: calc(100% - 20px);
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.tag-form-content .form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.tag-form-content .btn-success {
+  background-color: #28a745;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.tag-form-content .btn-success:hover {
+  background-color: #218838;
+}
+
+.tag-form-content .btn-secondary {
+  background-color: #6c757d;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.tag-form-content .btn-secondary:hover {
+  background-color: #5a6268;
+}

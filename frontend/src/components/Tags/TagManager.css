@@ -1,0 +1,156 @@
+.tag-manager-container {
+  border: 1px solid #e0e0e0;
+  padding: 15px;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  /* background-color: #f9f9f9; */
+}
+.tag-manager {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.badges-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3em 0.8em;
+  border-radius: 1em;
+  font-size: 0.95em;
+  font-weight: 500;
+  background: #e0e0e0;
+  color: #333;
+  transition: background 0.2s, color 0.2s;
+}
+.badge-available {
+  background: #FF7A00;
+  color: #333;
+}
+.badge-available:hover {
+  background: #b3e5fc;
+  color: #0277bd;
+}
+.badge-selected {
+  background: #e0e0e0;
+  color: #fff;
+}
+.selected-tags .badge {
+  background: #FF7A00;
+  color: #fff;
+}
+.remove-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  margin-left: 0.5em;
+  font-size: 1.1em;
+  cursor: pointer;
+}
+.create-tag {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+.create-tag input {
+  padding: 0.4em 0.8em;
+  border-radius: 1em;
+  border: 1px solid #ccc;
+  font-size: 1em;
+}
+.create-tag button {
+  padding: 0.4em 1em;
+  border-radius: 1em;
+  border: none;
+  background: #388e3c;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.create-tag button:disabled {
+  background: #bdbdbd;
+  cursor: not-allowed;
+}
+.loading {
+  color: #1976d2;
+  font-weight: 500;
+}
+.tag-input-container {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.tag-input {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  flex-grow: 1;
+}
+.tag-create-btn {
+  padding: 0.5rem 1rem;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.tag-create-btn:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+.loading {
+  color: #666;
+  font-style: italic;
+  margin: 0.5rem 0;
+}
+.suggestions-list {
+  list-style: none;
+  padding: 0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+.suggestion-item {
+  padding: 0.5rem;
+  cursor: pointer;
+}
+.suggestion-item:hover {
+  background-color: #f0f0f0;
+}
+.selected-tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+.tag-item {
+  display: flex;
+  align-items: center;
+  background-color: #e0e0e0;
+  padding: 0.3rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+.tag-remove-btn {
+  margin-left: 0.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #666;
+  font-size: 1rem;
+  line-height: 1;
+}
+.tag-remove-btn:hover {
+  color: #ff0000;
+}
+.tag-limit-msg {
+  color: #d32f2f;
+  font-weight: 500;
+  margin-top: 0.5em;
+}

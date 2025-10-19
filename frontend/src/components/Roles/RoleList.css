@@ -1,0 +1,74 @@
+.role-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.role-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.role-badge {
+  font-size: 0.85rem;
+  padding: 5px 10px;
+  margin-bottom: 8px;
+  display: inline-block;
+  font-weight: 600;
+  border-radius: 4px;
+  width: auto;
+  max-width: 100%;
+  text-align: center;
+}
+
+/* Para badges en tarjetas */
+.card .role-badge {
+  width: 100%;
+}
+
+/* Para badges en tablas */
+.table .role-badge {
+  width: 100%;
+  margin: 0 auto;
+  display: block;
+}
+
+.permission-tags {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.permission-badge {
+  border-radius: 20px;
+  padding: 5px 10px;
+}
+
+.permissions-container {
+  margin-top: 10px;
+}
+
+.permission-category {
+  margin-bottom: 10px;
+}
+
+.permission-category-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #fff;
+  background-color: #6c757d;
+  border-radius: 5px;
+  padding: 5px 10px;
+  text-align: center;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.permission-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.permissions-grid {
+  margin-top: 10px;
+}

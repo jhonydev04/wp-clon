@@ -1,0 +1,355 @@
+.profile-container {
+  padding-top: 100px;
+  padding-bottom: 50px;
+}
+
+.profile-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.profile-icon {
+  font-size: 3rem;
+  color: #FF7A00;
+  margin-bottom: 15px;
+}
+
+.profile-avatar-container {
+  /* margin-bottom: 20px; */
+  position: relative;
+  display: inline-block;
+}
+
+.profile-avatar {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #FF7A00;
+  margin: 0 auto;
+  display: block;
+}
+
+.profile-avatar-placeholder {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-color: #FF7A00;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 0 auto;
+}
+
+.avatar-preview {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 10px auto;
+  border: 3px solid #FF7A00;
+  display: block;
+}
+
+.avatar-placeholder {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: #FF7A00;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 10px auto;
+}
+
+.avatar-preview-container {
+  margin-bottom: 20px;
+}
+
+/* Estilos para las pestañas */
+.profile-tabs .nav-link {
+  color: #0A1622;
+  font-weight: 500;
+  padding: 10px 15px;
+  border-radius: 5px 5px 0 0;
+}
+
+/* Mejora para las pestañas activas */
+.profile-tabs .nav-link.active {
+  color: #FF7A00;
+  background-color: rgba(255, 122, 0, 0.15);
+  border-bottom: 3px solid #FF7A00;
+  font-weight: 600;
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}
+
+.profile-tabs .nav-link {
+  color: #0A1622;
+  font-weight: 500;
+  padding: 10px 15px;
+  border-radius: 5px 5px 0 0;
+  transition: all 0.3s ease;
+}
+
+.profile-tabs .nav-link:hover:not(.active) {
+  color: #FF7A00;
+  background-color: rgba(255, 122, 0, 0.05);
+  transform: translateY(-1px);
+}
+
+/* Botones */
+/* Estilos mejorados para botones */
+.btn-primary {
+  background-color: #FF7A00 !important;
+  border-color: #FF7A00 !important;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active {
+  background-color: #e66e00 !important;
+  border-color: #e66e00 !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Estilo para botones de peligro pero manteniendo coherencia */
+.btn-danger {
+  background-color: #dc3545 !important;
+  border-color: #dc3545 !important;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-danger:hover, .btn-danger:focus, .btn-danger:active {
+  background-color: #c82333 !important;
+  border-color: #bd2130 !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Asegurarse de que el botón de subir avatar tenga los mismos colores que los botones primarios */
+.avatar-upload-btn {
+  background-color: #FF7A00 !important;
+  border-color: #FF7A00 !important;
+  margin-top: 10px;
+}
+
+.avatar-upload-btn:hover {
+  background-color: #e66e00 !important;
+  border-color: #e66e00 !important;
+}
+
+.avatar-edit-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.avatar-edit-icon {
+  position: absolute;
+  bottom: -10px;
+  left: 15px;
+  background-color: #FF7A00;
+  color: white;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.avatar-edit-icon:hover {
+  background-color: #e66e00;
+  transform: scale(1.1);
+}
+
+.avatar-remove-icon {
+  position: absolute;
+  bottom: -10px;
+  right: 20px;
+  background-color: red;
+  color: white;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.avatar-remove-icon:hover {
+  background-color: #f51d3a;
+  transform: scale(1.1);
+}
+
+.permission-card {
+  min-height: 220px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.permission-card .card-header {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.permission-card .badge {
+  font-size: 0.9rem;
+}
+
+
+/* Nuevos estilos para el perfil rediseñado */
+.profile-avatar-small {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #FF7A00;
+  margin: 0 auto;
+  display: block;
+}
+
+.profile-avatar-placeholder-small {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-color: #FF7A00;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0 auto;
+}
+
+/* Estilos para alinear correctamente los datos de contacto */
+.contact-icon-container {
+  width: 30px;
+  text-align: center;
+  margin-right: 15px;
+}
+
+.contact-info-text {
+  font-size: 1rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.user-contact-info {
+  padding: 15px;
+  border-radius: 8px;
+  background-color: rgba(0, 0, 0, 0.02);
+  margin-top: 10px;
+}
+
+.user-contact-info .d-flex {
+  padding: 5px 0;
+}
+
+.profile-info-section {
+  padding: 15px;
+  border-right: 1px solid #eee;
+  height: 100%;
+}
+
+/* Ajustes para los iconos de contacto */
+.user-contact-info .fa-envelope,
+.user-contact-info .fa-calendar-alt {
+  font-size: 1.2rem;
+  width: 24px;
+  text-align: center;
+}
+
+.avatar-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.avatar-action-btn {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+  background-color: #FF7A00;
+  color: white;
+}
+
+.avatar-action-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Estilos para la sección de permisos */
+.permissions-section {
+  padding: 15px;
+}
+
+.permission-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 100%;
+}
+
+.permission-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.permission-card .card-header {
+  font-weight: 600;
+  text-align: center;
+}
+
+.permission-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.permission-list .fa-check {
+  color: #28a745;
+}
+
+/* Estilos responsivos para la sección de permisos */
+@media (max-width: 768px) {
+  .profile-info-section {
+    border-right: none;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .permissions-section {
+    padding-top: 0;
+  }
+}

@@ -1,0 +1,5 @@
+/* Añade este archivo si no existe */
+.user-edit-modal .modal-dialog {
+  max-width: 500px; /* Ajusta este valor según necesites */
+  margin: 1.75rem auto;
+}

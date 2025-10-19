@@ -1,0 +1,40 @@
+.admin-title {
+  color: #212529;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.categories-list .table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+.categories-list .btn-primary {
+  background-color: #FF7A00;
+  border-color: #FF7A00;
+}
+
+.categories-list .btn-primary:hover {
+  background-color: #e66e00;
+  border-color: #e66e00;
+}
+
+.categories-list .btn-outline-primary {
+  color: #FF7A00;
+  border-color: #FF7A00;
+}
+
+.categories-list .btn-outline-primary:hover {
+  background-color: #FF7A00;
+  color: white;
+}
+
+.categories-list .btn-outline-danger {
+  color: #dc3545;
+  border-color: #dc3545;
+}
+
+.categories-list .btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: white;
+}

@@ -1,0 +1,508 @@
+.post-list {
+  width: 100%;
+}
+
+.post-list .filters-container {
+  background-color: #f8f9fa;
+  padding: 1rem;
+  border-radius: 0.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.post-list .table th {
+  background-color: #f8f9fa;
+}
+
+.post-list .badge {
+  font-size: 0.75rem;
+  padding: 0.35em 0.65em;
+}
+
+.post-list .pagination {
+  margin-bottom: 0;
+}
+
+.post-list .btn-sm {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+}
+
+.post-list .table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 768px) {
+  .post-list .d-flex.justify-content-between {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+  
+  .post-list .pagination {
+    margin-top: 1rem;
+  }
+}
+
+/* Estilos para la tarjeta de post individual */
+.post-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 1px solid rgba(0, 0, 0, 0.125); /* Borde similar al de la imagen */
+  border-radius: 0.25rem; /* Bordes ligeramente redondeados */
+  overflow: hidden; /* Asegura que la imagen redondeada no sobresalga */
+  background-color: #fff; /* Fondo blanco */
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos para la imagen destacada dentro de la tarjeta */
+.post-card-image {
+  height: 100%; /* Ocupa toda la altura de la columna */
+  width: 100%; /* Ocupa todo el ancho de la columna */
+  object-fit: cover; /* Asegura que la imagen cubra el área sin distorsionarse */
+  /* Las esquinas redondeadas se aplican con la clase Bootstrap rounded-start */
+}
+
+/* Estilos para el extracto del post */
+.post-excerpt {
+  font-size: 0.9rem;
+  color: #6c757d;
+  margin-bottom: 1rem;
+  /* Limitar el texto si es necesario, aunque la imagen ya muestra "..." */
+  display: -webkit-box;
+  -webkit-line-clamp: 3; /* Limita a 2 líneas */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Estilos para los badges de categoría */
+.post-card .badge {
+  font-size: 0.75rem;
+  padding: 0.35em 0.65em;
+  /* El color de fondo y texto se maneja con clases de Bootstrap como bg-info, text-dark */
+}
+
+/* Estilos para el avatar del autor */
+.post-card .rounded-circle {
+  /* El tamaño se define inline en el JSX, pero puedes añadir estilos adicionales aquí si es necesario */
+  vertical-align: middle; /* Alinea verticalmente con el texto */
+}
+
+/* Ajustes para el cuerpo de la tarjeta para asegurar espaciado */
+.post-card .card-body {
+  padding: 1rem; /* Espaciado interno */
+}
+
+/* Asegurar que la fila dentro de la tarjeta no tenga padding extra */
+.post-card .row.g-0 {
+  --bs-gutter-x: 0;
+  --bs-gutter-y: 0;
+}
+
+/* Estilos para los botones de acción */
+.post-card .btn-sm {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+}
+
+.post-card-image {
+  height: 180px;
+  object-fit: cover;
+}
+
+.post-excerpt {
+  font-size: 0.9rem;
+  color: #6c757d;
+  margin-bottom: 1rem;
+}
+
+/* Estilos para las tarjetas horizontales */
+/* Estilos para las tarjetas horizontales en formato 2 por fila */
+.horizontal-post-list {
+  margin-left: -10px;
+  margin-right: -10px;
+}
+
+.horizontal-post-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  overflow: hidden;
+  height: 100%;
+}
+
+.horizontal-post-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.horizontal-post-image-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding-top: 10px;
+  padding-left: 10px;
+  height: 50%;
+}
+
+.horizontal-post-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.post-meta {
+  display: flex;
+  /* flex-direction: column; */
+  gap: 5px;
+  margin-top: 10px;
+  font-size: 0.8rem;
+}
+
+.post-author, .post-categories, .post-date, .post-status {
+  display: flex;
+  align-items: center;
+  color: #000;
+}
+
+.author-avatar, .author-avatar-placeholder {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f0f0;
+}
+
+.author-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Estilos responsivos */
+@media (max-width: 992px) {
+  .post-meta {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .horizontal-post-image-container {
+    max-height: 150px;
+  }
+}
+
+@media (max-width: 576px) {
+  .horizontal-post-card .row {
+    flex-direction: column;
+  }
+  
+  .horizontal-post-image-container {
+    max-height: 200px;
+  }
+  
+  .horizontal-post-card .col-md-3,
+  .horizontal-post-card .col-md-5,
+  .horizontal-post-card .col-md-4 {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+.post-card .card-footer {
+  border-top: 1px solid rgba(0, 0, 0, 0.125);
+  padding: 0.75rem;
+}
+
+.author-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #e0e0e0;
+}
+
+.author-avatar-placeholder {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+  font-size: 14px;
+  border: 1px solid #e0e0e0;
+}
+
+.post-author {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+/* Tooltip personalizado con fondo blanco */
+.white-tooltip .tooltip-inner {
+  background-color: white;
+  color: black;
+  border: 1px solid #dee2e6;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.white-tooltip .tooltip-arrow::before {
+  border-top-color: white;
+}
+
+/* Estilos generales para la lista de posts */
+.post-list {
+  margin-bottom: 2rem;
+}
+
+/* Estilos para las tarjetas de post */
+.post-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.post-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Contenedor de imagen */
+.post-image-container {
+  height: 100px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 0 0 10px !important;
+}
+
+.post-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Estilos para el cuerpo de la tarjeta */
+.post-card .card-body {
+  padding: 1rem;
+  flex-grow: 1;
+}
+
+.post-card .card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
+}
+
+.post-excerpt {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-align: justify;
+}
+
+/* Contenedor de metadatos */
+.post-meta-container {
+  padding: 0.5rem 1rem;
+  /* border-top: 1px solid #eee; */
+  /* background-color: #f9f9f9; */
+}
+
+/* Fila de categorías */
+.post-categories-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.category-icon {
+  color: black;
+  margin-right: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.category-badge {
+  font-size: 0.7rem;
+  padding: 0.25rem 0.5rem;
+  margin-right: 0.25rem;
+  background-color: #17a2b8;
+  font-weight: normal;
+}
+
+.category-badge-more {
+  font-size: 0.7rem;
+  padding: 0.25rem 0.5rem;
+  cursor: pointer;
+  background-color: #6c757d;
+  font-weight: normal;
+}
+
+/* Fila de información adicional */
+.post-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+}
+
+.post-date {
+  display: flex;
+  align-items: center;
+  color: black;
+}
+
+.date-icon {
+  color: black;
+  margin-right: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.status-badge {
+  font-size: 0.7rem;
+  padding: 0.25rem 0.5rem;
+  font-weight: normal;
+}
+
+/* Pie de página de la tarjeta */
+.post-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  background-color: white;
+  border-top: 1px solid #eee;
+}
+
+/* Autor del post */
+.post-author {
+  display: flex;
+  align-items: center;
+}
+
+.author-avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  margin-right: 0.5rem;
+  object-fit: cover;
+}
+
+.author-avatar-placeholder {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: #e9ecef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 0.5rem;
+  font-size: 0.7rem;
+  color: #6c757d;
+}
+
+/* Acciones del post */
+.post-actions {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.action-button {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.8rem;
+}
+
+/* Tooltip personalizado */
+.white-tooltip .tooltip-inner {
+  background-color: white;
+  color: black;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  max-width: 200px;
+}
+
+.white-tooltip .arrow::before {
+  border-top-color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .post-card .card-title {
+    font-size: 0.9rem;
+  }
+  
+  .post-excerpt {
+    font-size: 0.8rem;
+  }
+  
+  .post-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .post-actions {
+    margin-top: 0.5rem;
+    align-self: flex-end;
+  }
+}
+
+.post-tags-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 5px; /* Espacio entre categorías y etiquetas */
+}
+
+.tag-icon {
+  margin-right: 5px;
+  color: #6c757d; /* Color similar al de las categorías */
+}
+
+.tag-badge {
+  font-size: 0.7rem;
+  padding: 0.25rem 0.5rem;
+  margin-right: 0.25rem;
+  background-color: #FF7A00 !important;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.tag-badge-more {
+  font-size: 0.7rem;
+  padding: 0.25rem 0.5rem;
+  cursor: pointer;
+  background-color: #6c757d;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.post-tags-row .svg-inline--fa {
+  color: black; /* Color del icono faTag */
+}
+
+.post-tags-row .badge {
+  background-color: #FF7A00; /* Color de fondo de las insignias de etiqueta */
+  color: white; /* Color del texto de las insignias de etiqueta para contraste */
+}

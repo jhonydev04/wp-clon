@@ -1,0 +1,160 @@
+:root {
+  --primary-orange: #FF7A00;
+  --primary-blue: #0073AA;
+  --dark-blue: #0A1622;
+  --white: #FFFFFF;
+  --light-gray: #F5F7FA;
+  --gray: #6c757d;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color: #333;
+  background-color: var(--light-gray);
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.post-content-container {
+  /* Mantener la alineación inicial en el contenedor principal */
+  text-align: justify !important;
+}
+
+.post-content {
+  /* Asegurar que el div principal del contenido no fuerce una alineación */
+  text-align: justify !important;
+}
+
+.post-content > * {
+  /* Aplicar unset a los hijos directos para que hereden o usen sus propios estilos */
+  text-align: justify !important;
+}
+
+.post-eye-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  color: #FF7A00;
+}
+
+.post-eye-icon:hover {
+  color: #e66e00;
+  transform: scale(1.1);
+}
+
+.post-category-badge {
+  background-color: var(--primary-orange);
+  color: var(--white);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+a {
+  color: var(--primary-blue);
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--primary-orange);
+  text-decoration: none;
+}
+
+.btn-primary {
+  background-color: var(--primary-orange);
+  border-color: var(--primary-orange);
+}
+
+.btn-primary:hover {
+  background-color: #e66e00;
+  border-color: #e66e00;
+}
+
+.btn-outline-primary {
+  color: var(--primary-orange);
+  border-color: var(--primary-orange);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-orange);
+  border-color: var(--primary-orange);
+}
+
+.section-title {
+  position: relative;
+  margin-bottom: 30px;
+  color: var(--dark-blue);
+  font-weight: 700;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  width: 50px;
+  height: 3px;
+  background: var(--primary-orange);
+}
+
+.card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
